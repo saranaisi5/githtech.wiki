@@ -2,6 +2,7 @@ Moving out of a rented property is often a stressful and time-consuming process.
 
 A professional cleaning service not only simplifies the moving process but also ensures that tenants meet the expectations outlined in their lease agreements. From securing deposit returns to saving time and effort, end of tenancy cleaning offers numerous advantages that make moving out significantly easier.
 
+<img src="https://www.cleanersoflondon.co.uk/wp-content/uploads/2023/06/two-cleaners-carrying-out-end-of-tenancy-cleaning.jpg" alt="" width="400" height="225" />
 
 Meeting Landlord Expectations
 
@@ -25,7 +26,12 @@ Comprehensive Cleaning Coverage
 
 One of the key benefits of professional end of tenancy cleaning is its thoroughness. Unlike regular cleaning, which may focus on visible areas, end of tenancy cleaning is detailed and systematic. It typically includes:
 
-Deep cleaning of kitchens, including ovens, hobs, and cabinets Sanitizing bathrooms, removing limescale, and polishing fixtures Vacuuming and steam cleaning carpets and upholstery Dusting and wiping all surfaces, including skirting boards and light fixtures Cleaning windows, doors, and frames Removing cobwebs and addressing hidden areas
+Deep cleaning of kitchens, including ovens, hobs, and cabinets
+Sanitizing bathrooms, removing limescale, and polishing fixtures
+Vacuuming and steam cleaning carpets and upholstery
+Dusting and wiping all surfaces, including skirting boards and light fixtures
+Cleaning windows, doors, and frames
+Removing cobwebs and addressing hidden areas
 
 This comprehensive approach ensures that every part of the property is cleaned to a high standard, leaving no room for complaints during inspections.
 
