@@ -1,6 +1,6 @@
 <h1 style="text-align: justify;"><strong>Self-Hosted GitHub Actions Runner on a VPS: 2026 Cost Math, Setup, and Benchmarks</strong></h1>
 <p style="text-align: justify;"><span style="font-weight: 400;">After GitHub cut hosted runner prices 39%, here is the exact volume where a VPS still pays off.</span></p>
-<p style="text-align: justify;"><br /><br /></p>
+<p><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4bfgFp_uhWgNxVGZH0wifU4fXUJzVOlZkR6kclfx8d5TFfrm20wQyIRzl&amp;s=10" alt="" width="400" height="240" /></p>
 <p style="text-align: justify;"><span style="font-weight: 400;">I run a private monorepo whose CI/CD pipeline installs roughly 900 npm packages, builds three Docker images, and runs an integration suite.&nbsp;</span></p>
 <p style="text-align: justify;"><span style="font-weight: 400;">On GitHub-hosted runners it billed </span><span style="font-weight: 400;">[MEASURED: your monthly minutes]</span><span style="font-weight: 400;"> minutes per month.&nbsp;</span></p>
 <p style="text-align: justify;"><span style="font-weight: 400;">I moved it to a self-hosted GitHub Actions runner VPS to cut the bill and the wall-clock wait.&nbsp;</span></p>
